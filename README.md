@@ -6,13 +6,13 @@ I work on mortgage software testing and build applications that combine machine 
 
 ## Featured projects
 
-### [Passage · LangGraph document assistant](https://github.com/saikiranreddyarumalla/document-rag-chatbot)
+### [Passage · Document RAG assistant](https://saikiranreddyarumalla.github.io/document-rag-chatbot/)
 
-A local question-answering app for PDF and text documents. It retrieves evidence with MiniLM, generates short answers with FLAN-T5 and shows the source passage. LangGraph routes follow-up questions to source recall or a calculator.
+Ask questions about PDF or text documents. MiniLM finds relevant passages and FLAN-T5 Small generates short answers with citations. The browser demo runs locally on your device. The Python version uses LangGraph for tool routing, evidence checks and follow-up questions.
 
 **Try the example** — The handbook says the upload limit is 8 MB. Ask “Double that” and the app labels 16 MB as a calculation while keeping the original rule visible.
 
-[Source code](https://github.com/saikiranreddyarumalla/document-rag-chatbot) · [Run locally](https://github.com/saikiranreddyarumalla/document-rag-chatbot#run-locally) · [Example walkthrough](https://github.com/saikiranreddyarumalla/document-rag-chatbot/blob/main/WALKTHROUGH.md) · [Workflow tests](https://github.com/saikiranreddyarumalla/document-rag-chatbot/blob/main/test_workflow.py)
+[Open live app](https://saikiranreddyarumalla.github.io/document-rag-chatbot/) · [Source code](https://github.com/saikiranreddyarumalla/document-rag-chatbot) · [Run locally](https://github.com/saikiranreddyarumalla/document-rag-chatbot#run-locally) · [Example walkthrough](https://github.com/saikiranreddyarumalla/document-rag-chatbot/blob/main/WALKTHROUGH.md) · [Workflow tests](https://github.com/saikiranreddyarumalla/document-rag-chatbot/blob/main/test_workflow.py)
 
 ### [Bhagavad Gita · Audio practice app](https://saikiranreddyarumalla.github.io/Bhagavad-Gita/)
 
